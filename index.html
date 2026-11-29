@@ -188,6 +188,21 @@ section{padding:120px 60px;position:relative;z-index:1}
 .ptag{font-size:11px;font-weight:600;color:var(--lime);background:rgba(202,255,0,.08);border:1px solid rgba(202,255,0,.22);padding:5px 11px;border-radius:4px}
 .proj-cta{display:inline-flex;align-items:center;gap:8px;font-size:13px;font-weight:700;color:var(--white);text-decoration:none;border:1px solid rgba(255,255,255,.2);padding:10px 20px;border-radius:50px;transition:border-color .2s,color .2s,gap .2s,background .2s;white-space:nowrap}
 .proj-cta:hover{border-color:var(--lime);color:var(--lime);background:rgba(202,255,0,.05);gap:12px}
+.bg-ricoz{background:linear-gradient(155deg,#071013 0%,#0b1d24 48%,#060b0e 100%)}
+.bg-ricoz::before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse 50% 65% at 25% 55%,rgba(16,185,129,.18),transparent 65%),radial-gradient(ellipse 35% 45% at 75% 25%,rgba(202,255,0,.08),transparent 55%)}
+.proj-vis{height:auto;min-height:360px}
+.proj-details{border-top:1px solid var(--border);padding:32px 40px 36px;display:flex;flex-direction:column;gap:28px;background:rgba(255,255,255,.015)}
+.proj-detail-grid{display:grid;grid-template-columns:1fr 1.35fr;gap:28px}
+.proj-block-title{font-size:11px;font-weight:700;letter-spacing:1.4px;text-transform:uppercase;color:var(--lime);margin-bottom:14px}
+.proj-bullets{list-style:none;display:flex;flex-direction:column;gap:10px;padding:0;margin:0}
+.proj-bullets li{font-size:13.5px;color:rgba(240,240,240,.72);line-height:1.6;padding-left:16px;position:relative}
+.proj-bullets li::before{content:'';position:absolute;left:0;top:9px;width:5px;height:5px;border-radius:50%;background:var(--lime)}
+.proj-design-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+.proj-design-item{background:rgba(255,255,255,.025);border:1px solid var(--border);border-radius:10px;padding:14px 16px}
+.proj-design-item strong{display:block;font-size:13px;color:var(--white);margin-bottom:5px}
+.proj-design-item span{display:block;font-size:12.5px;color:rgba(240,240,240,.62);line-height:1.55}
+.proj-progress{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;padding-top:18px;border-top:1px solid var(--border);font-size:13px;color:rgba(240,240,240,.65);line-height:1.6}
+@media(max-width:960px){.proj-details{padding:24px}.proj-detail-grid,.proj-design-grid{grid-template-columns:1fr}}
 
 /* ── CERTIFICATES ── */
 #certs{background:var(--bg2);border-top:1px solid var(--border)}
@@ -581,42 +596,71 @@ section[id]:not(#hero)::before {
   <div class="proj-list">
     <div class="proj-card reveal d1">
       <div class="proj-vis">
-        <div class="proj-bg bg-bb"></div>
+        <div class="proj-bg bg-ricoz"></div>
         <div class="proj-content-overlay"></div>
         <div class="proj-content">
-          <div class="bb-logo-badge"><img src="data:image/webp;base64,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" alt="BigBasket logo" width="64" height="64" loading="lazy" decoding="async"></div>
-          <div class="proj-pill">UX Research</div>
-          <div class="proj-title">BIGBASKET<br>PAYMENT UX</div>
-          <p class="proj-desc">End-to-end UX research on BigBasket's payment management experience. Competitive analysis across Zepto, Instamart & BigBasket. Mapped user journeys, identified friction points, and designed a centralized payment solution.</p>
-          <div class="proj-foot">
-            <div class="proj-tags"><span class="ptag">UX Research</span><span class="ptag">Competitive Analysis</span><span class="ptag">User Persona</span><span class="ptag">Journey Mapping</span><span class="ptag">Figma</span></div>
-            <a href="https://www.figma.com/design/Z6ek9r8VUUokv7XVy7jdNv/Big-basket-UX" class="proj-cta" target="_blank">View Case Study →</a>
-          </div>
-        </div>
-      </div>
-    </div>
-    <div class="proj-card reveal d2">
-      <div class="proj-vis">
-        <div class="proj-bg bg-converse"></div>
-        <div class="proj-content-overlay"></div>
-        <div class="proj-content">
-          <div class="proj-pill">UX Case Study</div>
-          <div class="proj-title">CONVERSE AI<br>PLATFORM</div>
-          <p class="proj-desc">UX research and mobile UI design for a multi-model AI platform — bringing ChatGPT, Claude, Gemini & more into one unified workspace. Designed onboarding flows, model selection, chat interface, and sign-up screens with a dark purple identity.</p>
+          <div class="proj-pill">In Development · UX/Product Designer</div>
+          <div class="proj-title">RICOZSPEND</div>
+          <p class="proj-desc">RicozSpend is a spend visibility and compliance platform for finance teams and founders. I'm redesigning the marketing website and designing a companion mobile app, with a focus on readability, clearer navigation, and turning visitors into booked conversations.</p>
           <div class="proj-foot">
             <div class="proj-tags">
-              <span class="ptag">UX Research</span>
-              <span class="ptag">Mobile UI</span>
-              <span class="ptag">User Flow</span>
-              <span class="ptag">Prototyping</span>
+              <span class="ptag">UX/Product Design</span>
+              <span class="ptag">Website Redesign</span>
+              <span class="ptag">Mobile App</span>
               <span class="ptag">Figma</span>
+              <span class="ptag">Vercel</span>
             </div>
-            <a href="https://www.figma.com/design/96TRdZeMZ84qzdkoFkuwmf/Converse-AI" class="proj-cta" target="_blank">View Case Study →</a>
+            <a href="https://ricoz-spend.vercel.app" class="proj-cta" target="_blank" rel="noopener noreferrer">View Live Site ↗</a>
           </div>
         </div>
       </div>
+      <div class="proj-details">
+        <div class="proj-detail-grid">
+          <div>
+            <div class="proj-block-title">The Problem</div>
+            <ul class="proj-bullets">
+              <li>The existing color theme reduced readability, especially for data-heavy sections.</li>
+              <li>Navigation between sections felt abrupt.</li>
+              <li>Visitors had no clear path from interest to a conversation with the team.</li>
+              <li>The categories used in the platform (SaaS, Cloud, Marketing, Operations, Travel) weren't explained to new users.</li>
+            </ul>
+          </div>
+          <div>
+            <div class="proj-block-title">What I'm Designing</div>
+            <div class="proj-design-grid">
+              <div class="proj-design-item">
+                <strong>Category overview</strong>
+                <span>A dedicated section explaining the spend categories used across the platform, so new users understand how their data will be organized before they sign up.</span>
+              </div>
+              <div class="proj-design-item">
+                <strong>Lead-to-call CTA</strong>
+                <span>A conversion-focused call to action that moves a lead from interest to a booked call (e.g. "Book a 15-min Demo"), placed consistently across the page.</span>
+              </div>
+              <div class="proj-design-item">
+                <strong>CFO Playbook</strong>
+                <span>A content hub where the founder publishes governance frameworks and finance guidance, and users and employees read them — replacing the newsletter-only approach with a browsable library.</span>
+              </div>
+              <div class="proj-design-item">
+                <strong>Top navigation</strong>
+                <span>A redesigned nav bar with smoother transitions between tabs and sections, so moving through the site feels continuous.</span>
+              </div>
+              <div class="proj-design-item">
+                <strong>New color theme</strong>
+                <span>A revised palette chosen for readability and contrast, tested against accessibility guidelines.</span>
+              </div>
+              <div class="proj-design-item">
+                <strong>Mobile app</strong>
+                <span>A mobile experience organized into hubs, giving users quick access to spend, budgets, alerts, and the Playbook on the go.</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="proj-progress">
+          <span><strong style="color:var(--white)">Current progress:</strong> Design and development are ongoing. Updates will be added as the redesign moves through prototyping, testing, and launch.</span>
+          <span><strong style="color:var(--white)">Tools:</strong> Figma, Vercel</span>
+        </div>
+      </div>
     </div>
-    <!-- ADD PROJECT 5: duplicate block above -->
   </div>
 </section>
 
