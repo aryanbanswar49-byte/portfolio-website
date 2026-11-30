@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Aryan Banswar — Resume</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  :root {
+    --bg: #f4f4f5;
+    --paper: #ffffff;
+    --ink: #111827;
+    --sub: #4b5563;
+    --muted: #6b7280;
+    --line: #e5e7eb;
+    --accent: #1A1A1A;
+    --lime: #CAFF00;
+  }
+  body {
+    font-family: 'Manrope', -apple-system, BlinkMacSystemFont, sans-serif;
+    background: var(--bg);
+    color: var(--ink);
+    line-height: 1.55;
+    padding: 32px 16px 64px;
+  }
+  .toolbar {
+    max-width: 820px;
+    margin: 0 auto 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    flex-wrap: wrap;
+  }
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 10px 18px;
+    border-radius: 999px;
+    font-size: 13px;
+    font-weight: 700;
+    text-decoration: none;
+    cursor: pointer;
+    border: none;
+    font-family: inherit;
+    transition: transform .15s ease, opacity .15s ease;
+  }
+  .btn:hover { transform: translateY(-1px); }
+  .btn-back {
+    background: #ffffff;
+    color: var(--ink);
+    border: 1px solid var(--line);
+  }
+  .btn-print {
+    background: var(--accent);
+    color: var(--lime);
+  }
+  .sheet {
+    max-width: 820px;
+    margin: 0 auto;
+    background: var(--paper);
+    border-radius: 12px;
+    padding: 44px 48px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.06);
+  }
+  header {
+    border-bottom: 2px solid var(--ink);
+    padding-bottom: 18px;
+    margin-bottom: 22px;
+  }
+  h1 {
+    font-size: 30px;
+    font-weight: 800;
+    letter-spacing: -0.5px;
+    line-height: 1.1;
+    margin-bottom: 8px;
+  }
+  .contact-line {
+    font-size: 13px;
+    color: var(--sub);
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px 14px;
+  }
+  .contact-line a {
+    color: var(--ink);
+    text-decoration: none;
+    font-weight: 600;
+  }
+  .contact-line a:hover { text-decoration: underline; }
+  section { margin-bottom: 22px; }
+  section:last-child { margin-bottom: 0; }
+  h2 {
+    font-size: 12px;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 1.4px;
+    color: var(--ink);
+    border-bottom: 1px solid var(--line);
+    padding-bottom: 5px;
+    margin-bottom: 12px;
+  }
+  p {
+    font-size: 13.5px;
+    color: var(--sub);
+  }
+  .exp-item { margin-bottom: 15px; }
+  .exp-item:last-child { margin-bottom: 0; }
+  .exp-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 12px;
+    flex-wrap: wrap;
+  }
+  .exp-role {
+    font-size: 14.5px;
+    font-weight: 700;
+    color: var(--ink);
+  }
+  .exp-meta {
+    font-size: 12.5px;
+    font-weight: 600;
+    color: var(--muted);
+  }
+  .exp-company {
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--sub);
+    margin-bottom: 5px;
+  }
+  ul {
+    padding-left: 18px;
+    margin-top: 4px;
+  }
+  li {
+    font-size: 13px;
+    color: var(--sub);
+    margin-bottom: 3px;
+  }
+  .grid-2 {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 14px 24px;
+  }
+  .kv-row {
+    font-size: 13px;
+    color: var(--sub);
+    margin-bottom: 6px;
+  }
+  .kv-row:last-child { margin-bottom: 0; }
+  .kv-row strong { color: var(--ink); }
+
+  @media (max-width: 640px) {
+    .sheet { padding: 28px 22px; }
+    .grid-2 { grid-template-columns: 1fr; }
+  }
+  @media print {
+    body { background: #ffffff; padding: 0; }
+    .toolbar { display: none; }
+    .sheet {
+      box-shadow: none;
+      border-radius: 0;
+      padding: 0;
+      max-width: 100%;
+    }
+    a { text-decoration: none; color: inherit; }
+  }
+</style>
+</head>
+<body>
+
+<div class="toolbar">
+  <a href="index.html" class="btn btn-back">← Back to Portfolio</a>
+  <button type="button" class="btn btn-print" onclick="window.print()">Print / Save as PDF</button>
+</div>
+
+<main class="sheet">
+  <header>
+    <h1>ARYAN BANSWAR</h1>
+    <div class="contact-line">
+      <span><strong>Phone:</strong> 8303723496</span>
+      <span>•</span>
+      <span><strong>Email:</strong> <a href="mailto:aryanbanswar49@gmail.com">aryanbanswar49@gmail.com</a></span>
+      <span>•</span>
+      <span><strong>Location:</strong> Daliganj, Lucknow</span>
+    </div>
+    <div class="contact-line" style="margin-top: 4px;">
+      <span><strong>LinkedIn:</strong> <a href="https://www.linkedin.com/in/aryan-banswar-287767167" target="_blank" rel="noopener noreferrer">www.linkedin.com/in/aryan-banswar-287767167</a></span>
+      <span>•</span>
+      <span><strong>Portfolio:</strong> <a href="https://aryan-portfolio3.netlify.app/" target="_blank" rel="noopener noreferrer">https://aryan-portfolio3.netlify.app/</a></span>
+    </div>
+  </header>
+
+  <section>
+    <h2>Career Objective</h2>
+    <p>A dedicated and detail-oriented BBA graduate with hands-on experience in the full-cycle HR and Talent Acquisition process, specializing in both IT and Non-IT domains, including core manufacturing and chemical industries. Seeking an opportunity to leverage proven skills in candidate screening, ATS reporting, and general HR operations to contribute directly to organizational talent strategy and growth.</p>
+  </section>
+
+  <section>
+    <h2>Professional Experience</h2>
+
+    <div class="exp-item">
+      <div class="exp-head">
+        <span class="exp-role">Freelance Recruiter</span>
+        <span class="exp-meta">March 2026 – Present</span>
+      </div>
+      <div class="exp-company">Brainstash HR Consulting</div>
+      <ul>
+        <li>Successfully managed freelance hiring for diverse clients, specializing in sourcing and placement of candidates across both IT and Non-IT domains.</li>
+        <li>Spearheaded end-to-end recruitment for multiple projects, enhancing client talent pipelines and reducing time-to-hire.</li>
+        <li>Leveraged expertise in full-cycle recruitment to support organizational talent strategy for small to mid-sized businesses.</li>
+      </ul>
+    </div>
+
+    <div class="exp-item">
+      <div class="exp-head">
+        <span class="exp-role">Talent Acquisition Specialist</span>
+        <span class="exp-meta">September 2025 – Dec 2025</span>
+      </div>
+      <div class="exp-company">Sac Management</div>
+      <ul>
+        <li>Responsible for the end-to-end screening of candidates for specialized roles across multiple industries.</li>
+        <li>Actively involved in making and maintaining ATS reports to track recruitment progress and success metrics.</li>
+        <li>Utilized advanced Excel functions for data analysis, candidate tracking, and detailed reporting functions.</li>
+        <li>Focused primarily on recruitment for Non-IT profiles within the manufacturing, material, and chemical industries.</li>
+      </ul>
+    </div>
+
+    <div class="exp-item">
+      <div class="exp-head">
+        <span class="exp-role">HR Recruiter</span>
+        <span class="exp-meta">4 Months</span>
+      </div>
+      <div class="exp-company">Cyitech Search Pvt. Ltd.</div>
+      <ul>
+        <li>Managed the complete end-to-end recruitment cycle, from candidate search and initial contact to final offer and onboarding.</li>
+        <li>Proactively resolved process-level issues identified both during and post-hiring to ensure a smooth transition for new employees.</li>
+        <li>Maintained comprehensive candidate records and ensured timely follow-up communication throughout the process.</li>
+        <li>Coordinated effectively with team leads and hiring managers to ensure clear alignment on role requirements and candidate quality.</li>
+      </ul>
+    </div>
+
+    <div class="exp-item">
+      <div class="exp-head">
+        <span class="exp-role">HR Trainee</span>
+        <span class="exp-meta">August – October</span>
+      </div>
+      <div class="exp-company">Purezza Technologies</div>
+      <ul>
+        <li>Managed the end-to-end recruitment cycle, focusing on sourcing and screening for both IT and Non-IT profiles.</li>
+        <li>Assisted with training and development initiatives for new hires, ensuring alignment with company policy and culture.</li>
+        <li>Responsible for collecting, consolidating, and submitting the daily reports of all interns to management.</li>
+      </ul>
+    </div>
+
+    <div class="exp-item">
+      <div class="exp-head">
+        <span class="exp-role">HR Intern</span>
+        <span class="exp-meta">January 2024</span>
+      </div>
+      <div class="exp-company">Solution Graph</div>
+      <ul>
+        <li>Assisted in core HR operations and daily recruitment tasks, providing essential support to the HR department.</li>
+        <li>Supported onboarding processes for new hires and diligently maintained the candidate and employee databases.</li>
+        <li>Participated in initial screening of resumes and efficiently coordinated interview schedules between candidates and hiring managers.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section>
+    <h2>Education</h2>
+    <div class="exp-head">
+      <span class="exp-role">Bachelor of Business Administration (BBA)</span>
+      <span class="exp-meta">Year of Passing: 2024 | CGPA: 5.9</span>
+    </div>
+    <div class="exp-company">Lucknow Public College of Professional Studies</div>
+  </section>
+
+  <section>
+    <h2>Technical &amp; Professional Skills</h2>
+    <div class="kv-row"><strong>Recruitment &amp; HR:</strong> Candidate Screening &amp; Onboarding, ATS Reporting, End-to-End Recruitment, Training Assistance, Daily Reporting, Team Management</div>
+    <div class="kv-row"><strong>Software:</strong> Tally ERP 9 &amp; Tally Prime, Excel (Advanced), MS Word, GST Filing, Figma, Canva</div>
+    <div class="kv-row"><strong>Core Competencies:</strong> English Communication, Leadership, Problem-solving</div>
+  </section>
+
+  <div class="grid-2">
+    <section>
+      <h2>Certifications</h2>
+      <ul>
+        <li>Tally ERP 9 &amp; Tally Prime</li>
+        <li>Design Fundamentals with AI by Adobe × Coursera</li>
+        <li>Graphic Design Essentials by Canva</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Personal Details</h2>
+      <div class="kv-row"><strong>Date of Birth:</strong> 05 July 2004</div>
+      <div class="kv-row"><strong>Languages Known:</strong> Hindi (Fluent), English (Fluent)</div>
+      <div class="kv-row"><strong>Hobbies:</strong> Writing, Listening to Music/Podcasts</div>
+    </section>
+  </div>
+</main>
+
+</body>
+</html>
